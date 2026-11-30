@@ -229,56 +229,43 @@ print(high_rated)
 ### Скриншоты выполнения (в хронологическом порядке)
 
 1. **Подключение файла БД `db.sqlite3` в менеджере SQLiteStudio (пустая БД до миграций):**  
-   `<img src="screenshots/01_sqlitestudio_empty_db.png" alt="Подключение пустой БД в SQLiteStudio">`  
-   `![Подключение пустой БД в SQLiteStudio](screenshots/01_sqlitestudio_empty_db.png)`
+   ![Подключение пустой БД в SQLiteStudio](screenshots/01_sqlitestudio_empty_db.png)
 
 2. **Описание модели `News` в `news/models.py` и установка библиотеки `Pillow`:**  
-   `<img src="screenshots/02_model_news_and_pillow.png" alt="Модель News и установка Pillow">`  
-   `![Модель News и установка Pillow](screenshots/02_model_news_and_pillow.png)`
+   ![Модель News и установка Pillow](screenshots/02_model_news_and_pillow.png)
 
 3. **Создание файла миграции (`makemigrations`) и просмотр SQL-запроса (`sqlmigrate news 0001`):**  
-   `<img src="screenshots/03_makemigrations_sqlmigrate.png" alt="Создание миграции и просмотр SQL">`  
-   `![Создание миграции и просмотр SQL](screenshots/03_makemigrations_sqlmigrate.png)`
+   ![Создание миграции и просмотр SQL](screenshots/03_makemigrations_sqlmigrate.png)
 
 4. **Применение миграций к базе данных (`python manage.py migrate`):**  
-   `<img src="screenshots/04_migrate_console.png" alt="Выполнение команды migrate">`  
-   `![Выполнение команды migrate](screenshots/04_migrate_console.png)`
+   ![Выполнение команды migrate](screenshots/04_migrate_console.png)
 
 5. **Структура созданной таблицы `news_news` и её DDL-код в SQLiteStudio:**  
-   `<img src="screenshots/05_sqlitestudio_table_news.png" alt="Структура и DDL таблицы news_news">`  
-   `![Структура и DDL таблицы news_news](screenshots/05_sqlitestudio_table_news.png)`
+   ![Структура и DDL таблицы news_news](screenshots/05_sqlitestudio_table_news.png)
 
 6. **Настройка `MEDIA_ROOT`, `MEDIA_URL` в `settings.py` и маршрута `static()` в `urls.py`:**  
-   `<img src="screenshots/06_media_settings_urls.png" alt="Настройка медиафайлов">`  
-   `![Настройка медиафайлов](screenshots/06_media_settings_urls.png)`
+   ![Настройка медиафайлов](screenshots/06_media_settings_urls.png)
 
 7. **Запуск `shell`, добавление записей (`Новость 1` – `Новость 5`) и вывод `connection.queries`:**  
-   `<img src="screenshots/07_shell_create_queries.png" alt="Создание записей в Django shell">`  
-   `![Создание записей в Django shell](screenshots/07_shell_create_queries.png)`
+   ![Создание записей в Django shell](screenshots/07_shell_create_queries.png)
 
 8. **Проверка добавленных записей (`Новость 1` – `Новость 5`) в SQLiteStudio:**  
-   `<img src="screenshots/08_sqlitestudio_created_rows.png" alt="Добавленные записи в SQLiteStudio">`  
-   `![Добавленные записи в SQLiteStudio](screenshots/08_sqlitestudio_created_rows.png)`
+   ![Добавленные записи в SQLiteStudio](screenshots/08_sqlitestudio_created_rows.png)
 
 9. **Переопределение метода `__str__()`, чтение всех записей (`all()`) и вывод в цикле `for`:**  
-   `<img src="screenshots/09_shell_read_all_str.png" alt="Чтение записей и работа метода __str__">`  
-   `![Чтение записей и работа метода __str__](screenshots/09_shell_read_all_str.png)`
+   ![Чтение записей и работа метода __str__](screenshots/09_shell_read_all_str.png)
 
 10. **Добавление дубликатов `'Новость 6'` и работа методов `filter()` и `get(pk=5)`:**  
-    `<img src="screenshots/10_shell_filter_get.png" alt="Работа методов filter и get">`  
-    `![Работа методов filter и get](screenshots/10_shell_filter_get.png)`
+    ![Работа методов filter и get](screenshots/10_shell_filter_get.png)
 
 11. **Обновление записи с `id=7` (`news7.title = 'Новость 7'` и `save()`) в `shell` и в SQLiteStudio:**  
-    `<img src="screenshots/11_update_record_7.png" alt="Обновление записи id=7">`  
-    `![Обновление записи id=7](screenshots/11_update_record_7.png)`
+    ![Обновление записи id=7](screenshots/11_update_record_7.png)
 
 12. **Удаление записи с `id=7` (`delete()`), проверка БД и исключение записи через `exclude()`:**  
-    `<img src="screenshots/12_delete_and_exclude.png" alt="Удаление записи и метод exclude">`  
-    `![Удаление записи и метод exclude](screenshots/12_delete_and_exclude.png)`
+    ![Удаление записи и метод exclude](screenshots/12_delete_and_exclude.png)
 
 13. **Выполнение индивидуального задания (Вариант 6 — модель `Review` и фильтр `rating__gt=3`):**  
-    `<img src="screenshots/13_variant6_review_crud.png" alt="Индивидуальное задание Вариант 6">`  
-    `![Индивидуальное задание Вариант 6](screenshots/13_variant6_review_crud.png)`
+    ![Индивидуальное задание Вариант 6](screenshots/13_variant6_review_crud.png)
 
 ---
 
