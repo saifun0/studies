@@ -63,3 +63,7 @@ desktop.ini
 # === Google Drive ===
 .tmp.driveupload/
 .tmp.drivedownload/
+# === Копии отчётов НИР для участников команды (чужие ФИО не публикуем) ===
+sem3/6. teamwork/team/
+sem3/6. teamwork/сдача/
+sem3/6. teamwork/tools/team.json
